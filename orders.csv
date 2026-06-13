@@ -1,0 +1,6 @@
+order_id,customer_name,store_location,lens_type,sphere,cylinder,coating,status,sla_hours,hours_elapsed,delay_reason
+EL-101,Rahul Sharma,Bengaluru - Indiranagar,Single Vision,0.0,0.0,Anti-Glare,Order Placed,24,2,
+EL-102,Priya Nair,Mumbai - Bandra,Progressive,-2.0,0.0,Blue Cut,Lab Processing,72,60,
+EL-103,Amit Verma,Delhi - Connaught Place,Bifocal,-1.0,-0.5,,Lab Processing,48,46,due to lens scratch
+EL-104,Sneha Reddy,Bengaluru - Jayanagar,Single Vision,-5.0,-2.0,Anti-Glare,Procurement Required,120,10,
+EL-105,Vikram Malhotra,Chennai - Adyar,Progressive,1.5,-0.25,Crizal,Delivered,72,68,
