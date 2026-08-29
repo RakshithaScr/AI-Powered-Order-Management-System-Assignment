@@ -6,7 +6,7 @@ I built this project to learn how Python, Machine Learning, and Streamlit can be
 
 The system checks orders, verifies lens availability, calculates the SLA, identifies order risks, and uses a Machine Learning model to predict whether an order may breach its SLA.
 
-## What This Project Does
+## Features
 
 - Tracks eyewear orders
 - Checks lens availability
@@ -14,9 +14,9 @@ The system checks orders, verifies lens availability, calculates the SLA, identi
 - Adds procurement time when a lens is not available
 - Identifies low, medium, and high-risk orders
 - Detects SLA-breached orders
-- Gives recommendations for orders that need attention
+- Provides recommendations for orders that need attention
 - Predicts SLA breach probability using Machine Learning
-- Displays everything in a Streamlit dashboard
+- Displays order information and ML predictions through a Streamlit dashboard
 
 ## Machine Learning
 
@@ -37,12 +37,7 @@ The features used by the model include:
 - SLA hours
 - SLA utilization
 
-The model provides:
-
-- Breach probability
-- Predicted breach result
-- ML risk level
-- Recommendation
+The model provides the breach probability, predicted result, risk level, and recommendation.
 
 ## Technologies Used
 
@@ -55,63 +50,44 @@ The model provides:
 
 ## Project Structure
 
-AI-Eyewear-OMS/
-│
-├── app.py
-├── order_engine.py
-├── inventory.py
-├── sla_engine.py
-├── ml_engine.py
-├── orders.csv
-├── historical_orders.csv
-├── requirements.txt
-└── README.md
-
-## Project Flow
-
-Order Data
-    ↓
-Inventory Check
-    ↓
-SLA Calculation
-    ↓
-Risk Analysis
-    ↓
-ML Prediction
-    ↓
-Streamlit Dashboard
+- app.py - Streamlit dashboard
+- order_engine.py - Handles order analysis
+- inventory.py - Checks lens inventory and procurement
+- sla_engine.py - Calculates SLA and order risk
+- ml_engine.py - Trains and runs the ML model
+- orders.csv - Current order data
+- historical_orders.csv - Historical data used for ML training
+- requirements.txt - Required Python packages
 
 ## How to Run
 
 Clone the repository:
 
-git clone <your-repository-url>
+    git clone <your-repository-url>
 
 Go to the project folder:
 
-cd AI-Eyewear-OMS
+    cd AI-Eyewear-OMS
 
 Install the required packages:
 
-pip install -r requirements.txt
+    pip install -r requirements.txt
 
-Run the Streamlit application:
+Run the application:
 
-streamlit run app.py
-
-The application will open in the browser.
+    streamlit run app.py
 
 ## What I Learned
 
 While building this project, I learned about:
 
 - Python application development
-- Working with CSV files and Pandas
+- Pandas and data processing
 - Feature engineering
 - Machine Learning classification
 - Random Forest
 - Model evaluation
-- Streamlit dashboards
+- Streamlit
 - Connecting multiple Python modules
 - Git and GitHub
 
