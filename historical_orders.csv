@@ -1,0 +1,61 @@
+order_id,customer_name,store_location,lens_type,sphere,cylinder,coating,procurement_required,hours_elapsed,sla_hours,quality_failure,delay_reason,sla_breached
+H001,Rahul,Bengaluru - Indiranagar,Single Vision,0.00,0.00,Anti-Glare,False,18,24,False,None,False
+H002,Priya,Bengaluru - Jayanagar,Progressive,-2.00,0.00,Blue Cut,False,68,72,False,None,False
+H003,Kiran,Bengaluru - Malleshwaram,Bifocal,-1.00,-0.50,Anti-Glare,False,45,48,False,None,False
+H004,Ananya,Bengaluru - Koramangala,Progressive,-5.00,-2.00,Blue Cut,True,115,120,False,None,False
+H005,Manoj,Bengaluru - Whitefield,Single Vision,-0.50,0.00,Anti-Glare,False,27,24,False,Late lab processing,True
+H006,Sahana,Bengaluru - Indiranagar,Progressive,1.50,-0.25,Crizal,False,50,72,False,None,False
+H007,Arjun,Bengaluru - Jayanagar,Bifocal,-1.00,-0.50,Blue Cut,False,49,48,True,Lens scratch,True
+H008,Megha,Bengaluru - HSR Layout,Single Vision,0.00,0.00,Anti-Glare,False,12,24,False,None,False
+H009,Harish,Bengaluru - Basavanagudi,Progressive,-2.00,0.00,Blue Cut,False,71,72,False,None,False
+H010,Nandini,Bengaluru - Malleshwaram,Bifocal,-0.50,0.00,Anti-Glare,False,32,48,False,None,False
+H011,Prakash,Bengaluru - Yelahanka,Progressive,-5.00,-2.00,Blue Cut,True,125,120,False,Vendor procurement delay,True
+H012,Deepa,Bengaluru - JP Nagar,Single Vision,1.00,0.00,Anti-Glare,False,21,24,False,None,False
+H013,Vinay,Bengaluru - Rajajinagar,Bifocal,-1.00,-0.50,Crizal,False,46,48,False,None,False
+H014,Asha,Bengaluru - Vijayanagar,Progressive,1.50,-0.25,Blue Cut,False,62,72,False,None,False
+H015,Rohan,Bengaluru - Marathahalli,Single Vision,-2.00,0.00,Anti-Glare,False,20,24,False,None,False
+H016,Swathi,Bengaluru - Banashankari,Progressive,-2.00,0.00,Crizal,False,76,72,False,Late finishing,True
+H017,Shiva,Bengaluru - Kengeri,Bifocal,-1.00,-0.50,Blue Cut,False,38,48,False,None,False
+H018,Lakshmi,Bengaluru - Indiranagar,Single Vision,0.00,0.00,Anti-Glare,False,23,24,False,None,False
+H019,Girish,Bengaluru - Whitefield,Progressive,-5.00,-2.00,Blue Cut,True,95,120,False,None,False
+H020,Keerthi,Bengaluru - Jayanagar,Bifocal,-1.00,-0.50,Anti-Glare,False,51,48,True,Lens power mismatch,True
+H021,Mahesh,Bengaluru - HSR Layout,Single Vision,-0.50,0.00,Blue Cut,False,16,24,False,None,False
+H022,Divya,Bengaluru - Koramangala,Progressive,1.50,-0.25,Crizal,False,67,72,False,None,False
+H023,Abhishek,Bengaluru - Electronic City,Bifocal,-1.00,-0.50,Anti-Glare,False,43,48,False,None,False
+H024,Shreya,Bengaluru - JP Nagar,Single Vision,1.00,0.00,Anti-Glare,False,26,24,False,Workshop delay,True
+H025,Gowda,Bengaluru - Yelahanka,Progressive,-2.00,0.00,Blue Cut,False,55,72,False,None,False
+H026,Chaitra,Bengaluru - Rajajinagar,Bifocal,-1.00,-0.50,Crizal,False,47,48,False,None,False
+H027,Suresh,Bengaluru - Vijayanagar,Single Vision,0.00,0.00,Anti-Glare,False,9,24,False,None,False
+H028,Anu,Bengaluru - Banashankari,Progressive,-5.00,-2.00,Blue Cut,True,119,120,False,None,False
+H029,Naveen,Bengaluru - Marathahalli,Bifocal,-0.50,0.00,Anti-Glare,False,44,48,False,None,False
+H030,Pooja,Bengaluru - Indiranagar,Single Vision,-2.00,0.00,Blue Cut,False,25,24,False,Late dispatch,True
+H031,Karthik,Bengaluru - Malleshwaram,Progressive,1.50,-0.25,Crizal,False,48,72,False,None,False
+H032,Rashmi,Bengaluru - Jayanagar,Bifocal,-1.00,-0.50,Anti-Glare,False,34,48,False,None,False
+H033,Ajay,Bengaluru - Whitefield,Progressive,-2.00,0.00,Blue Cut,False,70,72,False,None,False
+H034,Bhavya,Bengaluru - HSR Layout,Single Vision,0.00,0.00,Anti-Glare,False,22,24,False,None,False
+H035,Mohan,Bengaluru - Basavanagudi,Bifocal,-1.00,-0.50,Crizal,False,52,48,False,Late QC clearance,True
+H036,Neha,Bengaluru - Koramangala,Progressive,1.50,-0.25,Blue Cut,False,63,72,False,None,False
+H037,Yash,Bengaluru - Electronic City,Single Vision,-0.50,0.00,Anti-Glare,False,19,24,False,None,False
+H038,Shilpa,Bengaluru - JP Nagar,Progressive,-5.00,-2.00,Blue Cut,True,116,120,False,None,False
+H039,Suraj,Bengaluru - Kengeri,Bifocal,-1.00,-0.50,Anti-Glare,False,47,48,False,None,False
+H040,Radhika,Bengaluru - Banashankari,Single Vision,1.00,0.00,Crizal,False,28,24,False,Late processing,True
+H041,Tejas,Bengaluru - Indiranagar,Progressive,-2.00,0.00,Blue Cut,False,58,72,False,None,False
+H042,Harini,Bengaluru - Jayanagar,Bifocal,-0.50,0.00,Anti-Glare,False,41,48,False,None,False
+H043,Manjunath,Bengaluru - Yelahanka,Progressive,-5.00,-2.00,Blue Cut,True,122,120,False,Procurement delay,True
+H044,Varsha,Bengaluru - Rajajinagar,Single Vision,0.00,0.00,Anti-Glare,False,15,24,False,None,False
+H045,Santhosh,Bengaluru - Malleshwaram,Bifocal,-1.00,-0.50,Crizal,False,46,48,False,None,False
+H046,Rekha,Bengaluru - HSR Layout,Progressive,1.50,-0.25,Blue Cut,False,69,72,False,None,False
+H047,Akash,Bengaluru - Whitefield,Single Vision,-2.00,0.00,Anti-Glare,False,24,24,False,None,False
+H048,Geetha,Bengaluru - Koramangala,Bifocal,-1.00,-0.50,Blue Cut,False,50,48,True,Lens scratch during QC,True
+H049,Darshan,Bengaluru - Electronic City,Progressive,-2.00,0.00,Crizal,False,60,72,False,None,False
+H050,Shalini,Bengaluru - JP Nagar,Single Vision,1.00,0.00,Anti-Glare,False,18,24,False,None,False
+H051,Pranav,Bengaluru - Marathahalli,Progressive,-5.00,-2.00,Blue Cut,True,108,120,False,None,False
+H052,Shobha,Bengaluru - Banashankari,Bifocal,-0.50,0.00,Crizal,False,36,48,False,None,False
+H053,Chandan,Bengaluru - Vijayanagar,Single Vision,0.00,0.00,Anti-Glare,False,29,24,False,Late workshop processing,True
+H054,Monika,Bengaluru - Indiranagar,Progressive,1.50,-0.25,Blue Cut,False,66,72,False,None,False
+H055,Ganesh,Bengaluru - Jayanagar,Bifocal,-1.00,-0.50,Anti-Glare,False,48,48,False,None,False
+H056,Preethi,Bengaluru - Malleshwaram,Single Vision,-0.50,0.00,Crizal,False,14,24,False,None,False
+H057,Surya,Bengaluru - Yelahanka,Progressive,-2.00,0.00,Blue Cut,False,73,72,False,Late finishing,True
+H058,Divya,Bengaluru - HSR Layout,Bifocal,-1.00,-0.50,Anti-Glare,False,39,48,False,None,False
+H059,Ramesh,Bengaluru - Whitefield,Single Vision,1.00,0.00,Blue Cut,False,27,24,False,Late dispatch,True
+H060,Anjali,Bengaluru - Koramangala,Progressive,-5.00,-2.00,Blue Cut,True,118,120,False,None,False

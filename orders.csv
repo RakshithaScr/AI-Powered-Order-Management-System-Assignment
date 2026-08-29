@@ -1,0 +1,6 @@
+order_id,customer_name,store_location,lens_type,sphere,cylinder,coating,status,sla_hours,hours_elapsed,delay_reason
+ORD-1001,Rahul,Bengaluru - Indiranagar,Single Vision,0.0,0.0,Anti-Glare,Order Placed,24,2,
+ORD-1002,Priya Nair,Mumbai - Bandra,Progressive,-2.0,0.0,Blue Cut,Lab Processing,72,60,
+ORD-1003,Amit Verma,Delhi - Connaught Place,Bifocal,-1.0,-0.5,,Lab Processing,48,46,Lens scratch
+ORD-1004,Sneha,Bengaluru - Jayanagar,Progressive,-5.0,-2.0,Anti-Glare,Procurement Required,120,10,
+ORD-1005,Vikram,Chennai - Adyar,Progressive,1.5,-0.25,Crizal,Delivered,72,68,
