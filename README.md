@@ -1,6 +1,6 @@
-# AI-Powered Eyewear Order Management System
+# ML- Based Eyewear Order Management System
 
-This project is an AI-powered Order Management System for managing eyewear orders.
+This project is an Machine Learning Based Eyewear Order Management System for managing eyewear orders.
 
 I built this project to learn how Python, Machine Learning, and Streamlit can be used together to solve a practical problem.
 
